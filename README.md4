@@ -1,0 +1,56 @@
+SQL Developer Internship - Task 4: Aggregate Functions and Grouping
+Objective
+The primary objective of this task was to demonstrate proficiency in using SQL's Aggregate Functions (SUM, COUNT, AVG) and the GROUP BY and HAVING clauses to generate summarized insights from the e-commerce database.
+
+What I Did
+Database Setup: Ensured the base tables (Customer, Products, Orders, OrderDetails) were properly created and populated using e_commerce script 2.sql.
+
+Revenue Aggregation: Used SUM() combined with GROUP BY CustomerID to calculate the total amount spent by each customer. This provides a clear customer-wise revenue report.
+
+Counting and Categorization: Used COUNT() combined with GROUP BY Status to count the number of orders currently in each status (e.g., 'Shipped', 'Delivered').
+
+Averaging and Precision: Applied AVG() to the Quantity column, grouping by ProductID, and used ROUND() to maintain clean, readable output for the average sales quantity.
+
+Group Filtering: Implemented the HAVING clause to filter groups based on aggregated results, specifically to identify products with an average order quantity greater than 1.
+
+SQL Task 4 Interview Questions (Aggregate Functions & Grouping
+
+1. What is GROUP BY?
+	
+The GROUP BY clause is used to collect data from individual rows into summary rows based on identical values in one or more specified columns. It's necessary when applying aggregate functions (like SUM or COUNT) to subsets of data.
+
+2. Difference between WHERE and HAVING?	
+
+WHERE filters individual rows before the data is grouped and aggregated. HAVING filters the groups of rows after the GROUP BY clause has been processed and the aggregation has occurred.
+
+3.How does COUNT(*) differ from COUNT(column)?
+	
+COUNT(*) counts the total number of rows in the result set, including those with NULL values. COUNT(column_name) only counts rows where the specified column has a non-NULL value.
+
+4. Can you group by multiple columns?
+	
+Yes. You can group by multiple columns. A new group is created whenever the combination of values in the grouping columns changes, allowing for highly specific data analysis (e.g., sales by Region and Quarter).
+
+5.What is ROUND() used for?	
+
+The ROUND() function rounds a numeric value to a specified number of decimal places. It is often used to ensure readability, especially when displaying averages calculated using AVG().
+
+6. How do you find the highest salary by department?
+	
+You use the MAX(Salary) aggregate function in conjunction with the GROUP BY Department clause.
+
+7. What is the default behavior of GROUP BY?	
+
+The GROUP BY clause itself does not sort the output data. If the grouped results need to be in a specific order, the ORDER BY clause must be explicitly used.
+
+8. Explain AVG and SUM.	
+
+SUM() calculates the total cumulative value of all entries in a numeric column. AVG() calculates the arithmetic mean by summing the values and dividing by the count of non-NULL values.
+
+9. How to count distinct values?
+	
+You use the DISTINCT keyword inside the COUNT function, for example: COUNT(DISTINCT City). This returns the number of unique, non-repeating values.
+
+10. What is an aggregate function?	
+
+An Aggregate Function is a function that performs a calculation on a set of rows (or a group) and returns a single summary value.
